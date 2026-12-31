@@ -1,0 +1,16 @@
+# Dados pessoais e histórico de sessões do Tutor Flow
+state/
+studies/
+
+# Arquivos temporários e de sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*~
+.~lock.*#
+
+# Configurações locais de editores / ferramentas de IA
+.vscode/
+.idea/
